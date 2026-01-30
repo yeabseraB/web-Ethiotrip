@@ -1,14 +1,16 @@
 {
+  "name": "frontend",
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "dev": "vike dev",
-    "build": "vike build",
-    "preview": "vike build && vike preview"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
-    "react": "^19.2.3",
-    "react-dom": "^19.2.3",
-    "vike": "^0.4.252",
-    "vike-react": "^0.6.19"
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.13.0"
   },
   "devDependencies": {
     "@types/react": "^19.2.9",
@@ -16,6 +18,5 @@
     "@vitejs/plugin-react": "^5.1.2",
     "typescript": "^5.9.3",
     "vite": "^7.3.1"
-  },
-  "type": "module"
+  }
 }

@@ -10,8 +10,7 @@
       "ESNext"
     ],
     "types": [
-      "vite/client",
-      "vike-react"
+      "vite/client"
     ],
     "noEmit": true,
     "skipLibCheck": true,
